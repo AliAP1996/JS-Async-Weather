@@ -9,36 +9,35 @@
   </head>
   <body>
     <section class="w-full">
-      <div
-        class="flex flex-col w-220 min-h-full mx-auto items-center justify-center mt-20 bg-gray-400 rounded-2xl p-4"
-      >
+      <div class="flex flex-col w-220 min-h-full mx-auto items-center justify-center mt-20 space-y-2 bg-gray-400 rounded-2xl p-4">
         <h3 id="cityName" class=""></h3>
         <h4 id="weatherCondition" class=""></h4>
         <img id="weatherIcon" alt="" />
-        <ul id="detailUL" class="flex flex-col justify-center items-center">
+        <ul id="detailUL" class="flex flex-col justify-center items-center space-y-2">
           <li class="flex justify-between items-center gap-8 w-150">
             <div>دما: <span id="heat"></span></div>
             <div>کمترین دما: <span id="minHeat"></span></div>
-            <div>بیشترین دما: <span id="maxheat"></span></div>
+            <div>بیشترین دما: <span id="maxHeat"></span></div>
           </li>
           <li>فشار: <span id="pressure"></span></li>
           <li>رطوبت: <span id="humidity"></span></li>
           <li>سرعت باد: <span id="windSpeed"></span></li>
-          <li>
+          <li class="flex justify-between items-center gap-8 w-150">
             <div>طول جغرافیایی: <span id="w-lon"></span></div>
             <div>عرض جغرافیایی: <span id="w-lat"></span></div>
           </li>
         </ul>
-        <div id="submitBtn"></div>
       </div>
 
       <div class="flex justify-center items-center gap-6 mt-10">
         <label for="changeCity">نام شهر را وارد کنید:  </label>
         <input type="text" name="changeCityInput" id="changeCityInput" class="bg-gray-300 py-2 px-3 rounded-2xl">
-        <button id="changeCityBtn" class="cursor-pointer bg-amber-500 py-2 px-5 rounded-2xl">تغییر</button>
+        <button id="changeCityBtn" class="cursor-pointer py-2 px-5 rounded-2xl">تغییر</button>
       </div>
     </section>
 
+    <script src="./js/ui.js"></script>
+    <script src="./js/weather.js"></script>
     <script src="./js/app.js"></script>
   </body>
 </html>
